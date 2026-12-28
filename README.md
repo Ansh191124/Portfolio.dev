@@ -2,6 +2,8 @@
 
 Next.js 16 · React 19 · TypeScript (strict) · Tailwind CSS 4 · Framer Motion · Anime.js · GSAP + ScrollTrigger · Three.js / React Three Fiber / drei · Lenis · React Flow · Lucide
 
+**Live site:** https://ansh191124.github.io/Portfolio.dev/
+
 ```bash
 npm install
 npm run dev      # http://localhost:3000
