@@ -77,7 +77,7 @@ export const projects: Project[] = [
       "A web app that identifies a medicine from a photo and explains it in English or Hinglish.",
     technologies: ["React", "Supabase", "Gemini", "Tailwind"],
     image: "",
-    liveUrl: "",
+    liveUrl: "https://medscanin.netlify.app",
     githubUrl: "https://github.com/Ansh191124/MedScan",
     featured: true,
     hue: 178,
