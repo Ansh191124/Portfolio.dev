@@ -193,7 +193,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "React Native"],
     image: "",
     liveUrl: "https://entrope.vercel.app",
-    githubUrl: "https://github.com/Ansh191124/Entrope",
+    githubUrl: "https://github.com/Ansh191124/CampusGuard",
     featured: true,
     hue: 142,
     problem:
